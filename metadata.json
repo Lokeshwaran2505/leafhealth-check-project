@@ -1,0 +1,5 @@
+{
+  "name": "Leaf Health Check",
+  "description": "AI-powered leaf health diagnosis tool. Upload a photo of a leaf to identify diseases and get care recommendations.",
+  "requestFramePermissions": ["camera"]
+}
